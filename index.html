@@ -2,69 +2,70 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DRAGI Links</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f5fb">
+  <meta name="description" content="Усі посилання DRAGI: підготовка до НМТ, вивчення мов, наші соцмережі та підтримка застосунку.">
+  <meta property="og:title" content="DRAGI — твій світ навчання">
+  <meta property="og:description" content="Навчайся, надихайся, залишайся на зв’язку. Усі посилання DRAGI в одному місці.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://links.dragi.app/assets/images/app_icon.jpg">
+  <meta property="og:url" content="https://links.dragi.app/">
+  <title>DRAGI — твій світ навчання</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/app_icon.jpg">
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="background"></div>
-  <div class="container">
-    <!-- Use the pre-cropped round logo with transparent corners -->
-    <img src="assets/images/app_icon_round.png" alt="DRAGI logo" class="logo">
-    <h1>DRAGI</h1>
-    <p class="tagline">Із застосунком Драгі до НМТ - успішно та в кайф.<br>Ми на звʼязку!😇</p>
-    <div class="links">
-      <details class="dropdown">
-        <summary>Підтримка застосунку👋</summary>
-        <div class="submenu">
-          <a href="https://t.me/dragi_support" class="sub-link">
-            <img src="assets/images/telegram.png" alt="telegram" class="icon-small">
-            <span>Написати у Telegram</span>
-          </a>
-          <a href="mailto:contact@dragi.app" class="sub-link">
-            <!-- Invisible icon placeholder to equalize height with other sublinks -->
-            <img src="assets/images/telegram.png" alt="" class="icon-small hidden-icon">
-            <span>Написати листа📄</span>
-          </a>
+  <a class="skip-link" href="#links" data-copy="skip">Перейти до посилань</a>
+  <div class="ambient ambient-purple" aria-hidden="true"></div>
+  <div class="ambient ambient-peach" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="https://dragi.app" aria-label="DRAGI">
+        <img src="assets/images/app_icon.jpg" width="44" height="44" alt="">
+        <span>DRAGI<span class="brand-dot">.</span></span>
+      </a>
+      <div class="language-picker">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/></svg>
+        <label class="sr-only" for="language" data-copy="languageLabel">Мова сторінки</label>
+        <select id="language" name="language">
+          <option value="uk" lang="uk">Українська</option>
+          <option value="en" lang="en">English</option>
+          <option value="de" lang="de">Deutsch</option>
+          <option value="es" lang="es">Español</option>
+        </select>
+        <svg class="select-chevron" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 10 4 4 4-4"/></svg>
+      </div>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-sticker sticker-hello" aria-hidden="true"><span>Hello!</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m9 4 1.5 5.5L16 11l-5.5 1.5L9 18l-1.5-5.5L2 11l5.5-1.5L9 4ZM19 2l.8 2.7L22 5.5l-2.2.8L19 9l-.8-2.7-2.2-.8 2.2-.8L19 2Z"/></svg></div>
+        <div class="hero-sticker sticker-hola" aria-hidden="true">¡Hola! <span>✳</span></div>
+        <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-copy="eyebrow">Маленькі кроки. Великі зміни.</span></div>
+        <h1 id="hero-title"><span data-copy="title">Твій наступний крок —</span><br><span class="gradient-text" data-copy="titleAccent">з DRAGI.</span><svg class="title-spark" aria-hidden="true" viewBox="0 0 56 56"><path d="M28 0 34 20 54 14 38 28 54 42 34 36 28 56 22 36 2 42 18 28 2 14 22 20Z" fill="currentColor"/></svg></h1>
+        <p class="hero-description" data-copy="description">Навчайся, надихайся, залишайся на зв’язку.<br>Усе, що потрібно, — в одному місці.</p>
+        <div class="hero-rule" aria-hidden="true"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v16m-6-6 6 6 6-6"/></svg><span></span></div>
+      </section>
+      <div class="link-grid" id="links" tabindex="-1"></div>
+      <noscript>
+        <div class="no-script">
+          <p>DRAGI — НМТ / Language learning</p>
+          <p><a href="https://t.me/dragi_support">Підтримка НМТ у Telegram</a> · <a href="mailto:contact@dragi.app">Email support</a> · <a href="https://feedback.dragi.app/?lan=uk">Повідомити про помилку</a></p>
+          <p>НМТ: <a href="https://instagram.com/dragi_space">Instagram</a> · <a href="https://www.tiktok.com/@dragi_space">TikTok</a> · <a href="https://www.youtube.com/@dragi_space">YouTube</a></p>
+          <p>Languages (in English): <a href="https://instagram.com/dragi_learn">Instagram</a> · <a href="https://www.tiktok.com/@dragi_learn">TikTok</a> · <a href="https://www.youtube.com/@dragi_languages">YouTube</a></p>
+          <p><a href="https://progress.dragi.app">Долучайся до продуктивного вивчення мови / Start learning</a></p>
         </div>
-      </details>
-      <details class="dropdown">
-        <summary>Повідомити про помилку💁‍♂️</summary>
-        <div class="submenu">
-          <p>Дякуємо, що допомагаєте стати нам кращими!😊</p>
-          <p>Щоб ми якомога швидше могли виправили помилку, будь ласка, надішліть скрін, або скріни, де буде видно саму помилку та умову завдання.</p>
-          <p>Або альтернативно вкажіть умову завдання та номер теми і предмет, де ви її знайшли.</p>
-          <p>Дякуємо!🫂</p>
-          <a href="https://t.me/dragi_support" class="sub-link">
-            <img src="assets/images/telegram.png" alt="telegram" class="icon-small">
-            <span>Написати у Telegram</span>
-          </a>
-        </div>
-      </details>
-      <a href="https://instagram.com/dragi_space" class="link-item">
-        <img src="assets/images/instagram.png" alt="Instagram" class="icon">
-        <span>Instagram</span>
-      </a>
-      <a href="https://www.tiktok.com/@dragi_space" class="link-item">
-        <img src="assets/images/tiktok.png" alt="TikTok" class="icon">
-        <span>TikTok</span>
-      </a>
-      <a href="https://www.youtube.com/@dragi_space" class="link-item">
-        <img src="assets/images/youtube.png" alt="YouTube" class="icon">
-        <span>YouTube</span>
-      </a>
-      <a href="https://t.me/dragiapp_bot" class="link-item">
-        <img src="assets/images/telegram.png" alt="Telegram bot" class="icon">
-        <span>Telegram бот</span>
-      </a>
-      <a href="https://planning.dragi.app/" class="link-item">
-        <img src="assets/images/planner.png" alt="Безкоштовний планер" class="icon">
-        <span>Безкоштовний планер</span>
-      </a>
-    </div>
-    <footer>
-      <a href="https://dragi.app/terms-of-use">Умови використання</a> |
-      <a href="https://dragi.app/privacy-policy">Політика конфіденційності</a>
+      </noscript>
+      <p class="closing-note"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></svg><span data-copy="closing">Класно, що ти з нами.</span></p>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year">2026</span> DRAGI</p>
+      <nav aria-label="Правова інформація" data-copy-aria="legalLabel">
+        <a href="https://dragi.app/terms-of-use" target="_blank" rel="noopener noreferrer" data-copy="terms">Умови використання</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://dragi.app/privacy-policy" target="_blank" rel="noopener noreferrer" data-copy="privacy">Політика конфіденційності</a>
+      </nav>
+      <span class="footer-signoff"><span data-copy="signoff">Для твого наступного кроку</span> <span aria-hidden="true">↗</span></span>
     </footer>
   </div>
 </body>
