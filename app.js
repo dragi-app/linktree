@@ -3,60 +3,121 @@
   'use strict';
 
   const COPY = {
-    uk: {
-      pageTitle: 'DRAGI — твій світ навчання',
-      metaDescription: 'Усі посилання DRAGI: підготовка до НМТ, вивчення мов, наші соцмережі та підтримка застосунку.',
-      skip: 'Перейти до посилань', languageLabel: 'Мова сторінки', legalLabel: 'Правова інформація',
-      eyebrow: 'Маленькі кроки. Великі зміни.', title: 'Твій наступний крок —', titleAccent: 'з DRAGI.',
-      description: 'Навчайся, надихайся, залишайся на зв’язку.\nУсе, що потрібно, — в одному місці.',
-      nmt: 'НМТ', nmtKicker: 'Готуйся впевнено', nmtDescription: 'До НМТ — успішно та в кайф.',
-      languages: 'Мови', languagesKicker: 'Відкривай світ', languagesDescription: 'Нові слова. Нові можливості.',
-      englishBadge: 'in English', support: 'Підтримка застосунку', supportDescription: 'Ми поруч, якщо потрібна допомога',
-      telegram: 'Написати у Telegram', email: 'Написати листа',
-      report: 'Повідомити про помилку', reportDescription: 'Допоможи DRAGI стати кращим',
-      socials: 'Зустрінемось у соцмережах',
-      progress: 'Долучайся до продуктивного вивчення мови', progressDescription: 'Твій прогрес починається тут',
-      nmtNote: 'Твоя підготовка. Наш спільний результат.', closing: 'Класно, що ти з нами.',
-      terms: 'Умови використання', privacy: 'Політика конфіденційності', signoff: 'Для твого наступного кроку'
+    "uk": {
+      "pageTitle": "Dragi — підтримка та корисні посилання",
+      "metaDescription": "Підтримка застосунку Dragi, повідомлення про помилки, наші соцмережі та Dragi Progress.",
+      "skip": "Перейти до підтримки",
+      "languageLabel": "Мова сторінки",
+      "legalLabel": "Правова інформація",
+      "eyebrow": "Центр підтримки Dragi",
+      "title": "Підтримка Dragi.",
+      "titleAccent": "Ми на зв’язку.",
+      "description": "Звернися до команди або повідом про проблему.",
+      "nmt": "НМТ",
+      "nmtKicker": "Підготовка до іспиту",
+      "nmtDescription": "Соцмережі напряму підготовки до НМТ.",
+      "languages": "Мови",
+      "languagesKicker": "Вивчення мов",
+      "languagesDescription": "Мовні соцмережі та Dragi Progress.",
+      "englishBadge": "англійською",
+      "support": "Підтримка застосунку",
+      "supportDescription": "Написати команді Dragi",
+      "telegram": "НМТ: написати в Telegram",
+      "email": "Написати листа",
+      "report": "Повідомити про помилку",
+      "reportDescription": "Проблема в роботі Dragi",
+      "socials": "Наші соцмережі",
+      "progress": "Dragi Progress",
+      "progressDescription": "Челендж засновника та план твоєї мовної цілі.",
+      "terms": "Умови використання",
+      "privacy": "Політика конфіденційності",
+      "resources": "Наші соцмережі",
+      "resourceHint": "НМТ та мови",
+      "resourceCta": "Наші соцмережі та Dragi Progress"
     },
-    en: {
-      pageTitle: 'DRAGI — your world of learning',
-      metaDescription: 'Discover DRAGI language learning, our social channels, and app support. All your links in one place.',
-      skip: 'Skip to links', languageLabel: 'Page language', legalLabel: 'Legal information',
-      eyebrow: 'Small steps. Big changes.', title: 'Your next chapter.', titleAccent: 'With DRAGI.',
-      description: 'Learn, get inspired, stay connected.\nEverything you need, all in one place.',
-      languages: 'Languages', languagesKicker: 'Open up your world', languagesDescription: 'New words. New possibilities.',
-      englishBadge: 'in English', support: 'App support', supportDescription: 'Here whenever you need a hand',
-      email: 'Send an email', report: 'Report a bug', reportDescription: 'Help us make DRAGI even better',
-      socials: 'Let’s meet on social',
-      progress: 'Make your language learning count', progressDescription: 'Your progress starts here',
-      closing: 'Glad to have you here.', terms: 'Terms of use', privacy: 'Privacy policy', signoff: 'Made for your next step'
+    "en": {
+      "pageTitle": "Dragi — support and useful links",
+      "metaDescription": "Get help with the Dragi app, report a bug and find our social channels and Dragi Progress.",
+      "skip": "Skip to support",
+      "languageLabel": "Page language",
+      "legalLabel": "Legal information",
+      "eyebrow": "Dragi support centre",
+      "title": "Dragi support.",
+      "titleAccent": "We’re here to help.",
+      "description": "Contact the team or report a problem with the app.",
+      "languages": "Languages",
+      "languagesKicker": "Language learning",
+      "languagesDescription": "Social channels and Dragi Progress.",
+      "englishBadge": "in English",
+      "support": "App support",
+      "supportDescription": "Contact the Dragi team",
+      "email": "Send an email",
+      "report": "Report a bug",
+      "reportDescription": "Tell us what went wrong",
+      "socials": "Our social channels",
+      "progress": "Dragi Progress",
+      "progressDescription": "The founder’s challenge and a plan for your own language goal.",
+      "terms": "Terms of use",
+      "privacy": "Privacy policy",
+      "resources": "Our social channels",
+      "resourceHint": "Language learning",
+      "resourceCta": "Our social channels and Dragi Progress"
     },
-    de: {
-      pageTitle: 'DRAGI — deine Welt des Lernens',
-      metaDescription: 'Sprachen lernen mit DRAGI: unsere Social-Media-Kanäle und App-Support. Alle Links an einem Ort.',
-      skip: 'Zu den Links springen', languageLabel: 'Sprache der Seite', legalLabel: 'Rechtliche Informationen',
-      eyebrow: 'Kleine Schritte. Große Veränderungen.', title: 'Dein nächster Schritt.', titleAccent: 'Mit DRAGI.',
-      description: 'Lerne, lass dich inspirieren, bleib in Verbindung.\nAlles, was du brauchst, an einem Ort.',
-      languages: 'Sprachen', languagesKicker: 'Entdecke die Welt', languagesDescription: 'Neue Wörter. Neue Möglichkeiten.',
-      englishBadge: 'auf Englisch', support: 'App-Support', supportDescription: 'Wir helfen dir gerne weiter',
-      email: 'E-Mail schreiben', report: 'Fehler melden', reportDescription: 'Hilf uns, DRAGI noch besser zu machen',
-      socials: 'Wir sehen uns auf Social Media',
-      progress: 'Lerne Sprachen mit echtem Fortschritt', progressDescription: 'Dein Fortschritt beginnt hier',
-      closing: 'Schön, dass du dabei bist.', terms: 'Nutzungsbedingungen', privacy: 'Datenschutzerklärung', signoff: 'Für deinen nächsten Schritt'
+    "de": {
+      "pageTitle": "Dragi — Support und hilfreiche Links",
+      "metaDescription": "Hilfe zur Dragi-App, Fehler melden, unsere Social-Media-Kanäle und Dragi Progress.",
+      "skip": "Zum Support springen",
+      "languageLabel": "Sprache der Seite",
+      "legalLabel": "Rechtliche Informationen",
+      "eyebrow": "Dragi-Hilfe und Kontakt",
+      "title": "Dragi-Support.",
+      "titleAccent": "Wir helfen dir.",
+      "description": "Kontaktiere das Team oder melde ein Problem mit der App.",
+      "languages": "Sprachen",
+      "languagesKicker": "Sprachen lernen",
+      "languagesDescription": "Social Media und Dragi Progress.",
+      "englishBadge": "auf Englisch",
+      "support": "App-Support",
+      "supportDescription": "Kontaktiere das Dragi-Team",
+      "email": "E-Mail schreiben",
+      "report": "Fehler melden",
+      "reportDescription": "Ein Problem in der App",
+      "socials": "Unsere Social-Media-Kanäle",
+      "progress": "Dragi Progress",
+      "progressDescription": "Die Challenge des Gründers und ein Plan für dein eigenes Sprachziel.",
+      "terms": "Nutzungsbedingungen",
+      "privacy": "Datenschutzerklärung",
+      "resources": "Unsere Social-Media-Kanäle",
+      "resourceHint": "Sprachen lernen",
+      "resourceCta": "Unsere Kanäle und Dragi Progress"
     },
-    es: {
-      pageTitle: 'DRAGI — tu mundo de aprendizaje',
-      metaDescription: 'Aprende idiomas con DRAGI: nuestras redes sociales y soporte de la app. Todos los enlaces en un solo lugar.',
-      skip: 'Ir a los enlaces', languageLabel: 'Idioma de la página', legalLabel: 'Información legal',
-      eyebrow: 'Pequeños pasos. Grandes cambios.', title: 'Tu próximo paso.', titleAccent: 'Con DRAGI.',
-      description: 'Aprende, inspírate y mantente en contacto.\nTodo lo que necesitas, en un solo lugar.',
-      languages: 'Idiomas', languagesKicker: 'Descubre el mundo', languagesDescription: 'Nuevas palabras. Nuevas posibilidades.',
-      englishBadge: 'en inglés', support: 'Soporte de la app', supportDescription: 'Aquí cuando necesites ayuda',
-      email: 'Enviar un correo', report: 'Informar de un error', reportDescription: 'Ayúdanos a mejorar DRAGI',
-      socials: 'Nos vemos en las redes',
-      progress: 'Aprende idiomas y avanza de verdad', progressDescription: 'Tu progreso empieza aquí',
-      closing: 'Nos alegra que estés aquí.', terms: 'Términos de uso', privacy: 'Política de privacidad', signoff: 'Para tu próximo paso'
+    "es": {
+      "pageTitle": "Dragi — soporte y enlaces útiles",
+      "metaDescription": "Obtén ayuda con Dragi, informa de un error y encuentra nuestras redes sociales y Dragi Progress.",
+      "skip": "Ir al soporte",
+      "languageLabel": "Idioma de la página",
+      "legalLabel": "Información legal",
+      "eyebrow": "Ayuda y contacto de Dragi",
+      "title": "Soporte de Dragi.",
+      "titleAccent": "Estamos aquí.",
+      "description": "Contacta con el equipo o informa de un problema con la app.",
+      "languages": "Idiomas",
+      "languagesKicker": "Aprendizaje de idiomas",
+      "languagesDescription": "Redes sociales y Dragi Progress.",
+      "englishBadge": "en inglés",
+      "support": "Soporte de la app",
+      "supportDescription": "Contacta con el equipo de Dragi",
+      "email": "Enviar un correo",
+      "report": "Informar de un error",
+      "reportDescription": "Cuéntanos qué ha pasado",
+      "socials": "Nuestras redes sociales",
+      "progress": "Dragi Progress",
+      "progressDescription": "El reto del fundador y un plan para tu propia meta con el idioma.",
+      "terms": "Términos de uso",
+      "privacy": "Política de privacidad",
+      "resources": "Nuestras redes sociales",
+      "resourceHint": "Idiomas",
+      "resourceCta": "Nuestras redes y Dragi Progress"
     }
   };
 
@@ -91,10 +152,32 @@
 
   const STORAGE_KEY = 'dragi-language';
   const picker = document.getElementById('language');
-  const grid = document.getElementById('links');
+  const grid = document.getElementById('social-links');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let revealObserver = null;
+
+  function revealCards() {
+    if (reducedMotion.matches || !('IntersectionObserver' in window)) return;
+    try {
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          });
+        }, { threshold: .08 });
+      }
+      revealObserver.disconnect();
+      document.documentElement.classList.add('has-card-reveal');
+      grid.querySelectorAll('.link-card').forEach(card => revealObserver.observe(card));
+    } catch {
+      document.documentElement.classList.remove('has-card-reveal');
+    }
+  }
 
   function normalizeLocale(locale) {
-    const code = String(locale || '').toLowerCase().split(/[-_]/)[0];
+    const code = String(locale || '').trim().toLowerCase().split(/[-_]/)[0];
     return Object.hasOwn(COPY, code) ? code : null;
   }
 
@@ -140,23 +223,13 @@
     card.innerHTML = `
       <header class="card-header">
         <div class="card-topline"><span class="card-emblem">${icon(isNmt ? 'cap' : 'languages')}</span><span class="card-kicker">${isNmt ? copy.nmtKicker : copy.languagesKicker}</span></div>
-        <div class="card-title-line"><h2 class="card-title" id="${type}-title">${isNmt ? copy.nmt : copy.languages}</h2>${isNmt ? '' : `<span class="english-badge"${language === 'uk' ? ' lang="en"' : ''}>${copy.englishBadge}</span>`}</div>
+        <div class="card-title-line"><h2 class="card-title" id="${type}-title">${isNmt ? copy.nmt : copy.languages}</h2></div>
         <p class="card-description">${isNmt ? copy.nmtDescription : copy.languagesDescription}</p>
       </header>
-      <div class="card-links">
-        <details class="support">
-          <summary class="link-row"><span class="link-icon">${icon('support')}</span><span class="link-copy"><span class="link-title">${copy.support}</span><span class="link-description">${copy.supportDescription}</span></span>${icon('chevron', 'row-arrow support-chevron')}</summary>
-          <div class="support-options">
-            ${isNmt ? supportLink('https://t.me/dragi_support', copy.telegram, 'telegram') : ''}
-            ${supportLink('mailto:contact@dragi.app', copy.email, 'mail')}
-          </div>
-        </details>
-        ${externalLink(`https://feedback.dragi.app/?lan=${language}`, copy.report, copy.reportDescription, 'bug')}
-      </div>
-      <p class="social-label">${copy.socials}</p>
+      <div class="social-label"><span>${copy.socials}</span>${isNmt ? '' : `<span class="english-badge">${copy.englishBadge}</span>`}</div>
       <div class="card-links">${CHANNELS[type].map(channel => externalLink(channel.url, channel.name, channel.handle, channel.icon)).join('')}</div>
-      ${isNmt ? `<p class="card-footnote">${icon('sparkle')}${copy.nmtNote}</p>` : `
-        <a class="progress-link" href="https://progress.dragi.app" target="_blank" rel="noopener noreferrer">
+      ${isNmt ? '' : `
+        <a class="progress-link" href="https://progress.dragi.app/${language}/" target="_blank" rel="noopener noreferrer">
           <span class="link-icon">${icon('progress')}</span><span class="link-copy"><span class="link-title">${copy.progress}</span><span class="link-description">${copy.progressDescription}</span></span>${icon('arrow', 'row-arrow')}
         </a>`}
     `;
@@ -177,9 +250,14 @@
       element.setAttribute('aria-label', copy[element.dataset.copyAria]);
     });
     picker.value = language;
+    document.getElementById('report-link').href = `https://feedback.dragi.app/?lan=${language}`;
+    document.getElementById('primary-support-options').innerHTML =
+      supportLink('mailto:contact@dragi.app', copy.email, 'mail') +
+      (language === 'uk' ? supportLink('https://t.me/dragi_support', copy.telegram, 'telegram') : '');
     grid.classList.toggle('is-single', language !== 'uk');
     const cards = language === 'uk' ? [makeCard('nmt', language), makeCard('languages', language)] : [makeCard('languages', language)];
     grid.replaceChildren(...cards);
+    revealCards();
   }
 
   picker.addEventListener('change', () => {
@@ -193,4 +271,39 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
   render(initialLanguage());
+
+  // Touch and hover feedback never delay links or native support disclosure.
+  document.querySelectorAll('.action-button').forEach(button => {
+    button.addEventListener('pointerdown', event => {
+      if (reducedMotion.matches || (event.pointerType === 'mouse' && event.button !== 0)) return;
+      button.classList.add('is-pressed');
+      const rect = button.getBoundingClientRect();
+      const ripple = document.createElement('span');
+      ripple.className = 'tap-ripple';
+      ripple.setAttribute('aria-hidden', 'true');
+      ripple.style.left = `${event.clientX - rect.left}px`;
+      ripple.style.top = `${event.clientY - rect.top}px`;
+      button.append(ripple);
+      ripple.addEventListener('animationend', () => ripple.remove(), { once: true });
+    });
+    ['pointerup', 'pointercancel', 'pointerleave', 'blur'].forEach(type => {
+      button.addEventListener(type, () => button.classList.remove('is-pressed'));
+    });
+    button.addEventListener('pointermove', event => {
+      if (event.pointerType !== 'mouse' || reducedMotion.matches) return;
+      const rect = button.getBoundingClientRect();
+      button.style.setProperty('--tilt-x', `${((event.clientY - rect.top) / rect.height - .5) * -5}deg`);
+      button.style.setProperty('--tilt-y', `${((event.clientX - rect.left) / rect.width - .5) * 5}deg`);
+    });
+    button.addEventListener('pointerleave', () => {
+      button.style.removeProperty('--tilt-x');
+      button.style.removeProperty('--tilt-y');
+    });
+  });
+  window.addEventListener('pageshow', () => {
+    document.querySelectorAll('.is-pressed, .tap-ripple').forEach(element => {
+      if (element.classList.contains('tap-ripple')) element.remove();
+      else element.classList.remove('is-pressed');
+    });
+  });
 })();

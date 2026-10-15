@@ -1,0 +1,5 @@
+.DS_Store
+.local-review/
+dragi-linktree-social-media/
+node_modules/
+*.log
